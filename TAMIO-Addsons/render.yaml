@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: tamio-addsons
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TAMILMV_URL
+        value: https://www.1tamilmv.money
+      - key: PREFERRED_LANGS
+        value: Tamil,Tamil-Dubbed,Multi-Audio
+      - key: PREFERRED_QUALITIES
+        value: 1080p,720p,4K,2160p
+      - key: CACHE_TTL_MINUTES
+        value: "120"
+      - key: MAX_STREAMS
+        value: "20"
+      - key: DEBUG
+        value: "false"

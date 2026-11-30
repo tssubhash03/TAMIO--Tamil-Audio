@@ -1,0 +1,22 @@
+{
+  "name": "tamio-addsons",
+  "version": "1.0.0",
+  "description": "Stremio/Nuvio add-on for Tamil & Tamil-dubbed movies from 1TamilMV with direct file-hoster streaming",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["stremio", "nuvio", "addon", "tamil"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.0",
+    "cors": "^2.8.5"
+  }
+}
